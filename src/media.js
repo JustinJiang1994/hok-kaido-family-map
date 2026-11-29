@@ -561,7 +561,8 @@ const PLACE_MEDIA={
       "东门餐厅カムイチカプ官网列2026/5/1—2027/4/7餐厅11:00—15:00、末点14:30，随动物园开园但可能单独休业。11月4日发表、10月18日带两岁儿童到访的个人文章提到儿童椅、餐具及儿童餐；属秋季单次经验，12月设施数量、七人同桌、排队与出餐时间未确认，不引用秋季等待时长作冬季保证。",
       "11月11日园方公告MYZOOKAN更新上线：可在园内扫码登记官方LINE，从菜单进入免费网页内容；地图可查免费休息处、厕所及授乳室，也可做动物观察问答和图鉴。属于可选工具，不要求额外安装独立App，不是入园前置步骤；本次未登记、上传照片或验证现场网络。",
       "11月21日补核园方设施与交通页：12月20日若天气和道路允许，可优先看企鹅馆360度水下隧道（当天开放另核），不以企鹅散步必开为前提；散步预计12月下旬、依积雪，首日仍未确认。旭川站前6号站台41/47路成人670日元单程，6成人往返加1000日元园票参考14040日元；幼儿普通公交票规未核实，未计入。若路况不适合则改旭川市区室内，别为两日优惠重复奔波。",
-      "11月22日补充近期家庭样本：SYSTYLE文章11月16日发表、20日更新，记11月冬期开园初无雪到访，孩子反复看企鹅馆水下隧道、河马馆及儿童牧场。九处约2.5小时只是该家庭经验，不套用到12月雪天。可把企鹅馆与河马馆作为短线重点，楼间仍需走室外；园方确认冬季儿童牧场可在室内接触兔或天竺鼠，但当天时间看入口公告，不沿用游记场次或保证动物行为。原有西门车辆限制和夏季才借童车规则不变，企鹅散步首日仍未核。"
+      "11月22日补充近期家庭样本：SYSTYLE文章11月16日发表、20日更新，记11月冬期开园初无雪到访，孩子反复看企鹅馆水下隧道、河马馆及儿童牧场。九处约2.5小时只是该家庭经验，不套用到12月雪天。可把企鹅馆与河马馆作为短线重点，楼间仍需走室外；园方确认冬季儿童牧场可在室内接触兔或天竺鼠，但当天时间看入口公告，不沿用游记场次或保证动物行为。原有西门车辆限制和夏季才借童车规则不变，企鹅散步首日仍未核。",
+      "11月29日补核园方11月25日图书馆消息：游园后可到动物资料展示馆二楼的动物图书馆暖身，冬季通常10:30—15:30，可读圣诞绘本，园方也准备冬季手工。设施页提示进馆需脱鞋，活动或临时休馆可能调整开放；12月20日实际开放、推车上楼方式、七人同时休息空间和具体手作安排未确认。可接在企鹅馆、河马馆短线后，不增加一个独立收费景点，也不把室内暖身当作企鹅散步必开的依据。"
     ],
     "history": null,
     "facts": [
@@ -626,7 +627,7 @@ const PLACE_MEDIA={
         "value": "MYZOOKAN：园内扫码登记官方LINE后进入免费网页，可查休息处、厕所、授乳室；非必装。"
       }
     ],
-    "checkedOn": "2026-11-22",
+    "checkedOn": "2026-11-29",
     "informationSources": [
       "https://www.visit-hokkaido.jp/spot/detail_10043.html",
       "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/event/event202609.html",
@@ -643,7 +644,9 @@ const PLACE_MEDIA={
       "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/d055082.html",
       "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d053767.html",
       "https://systyle.net/archives/1480",
-      "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/event/d054855.html"
+      "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/event/d054855.html",
+      "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/blog/news/d085131.html",
+      "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/d05511823.html"
     ]
   },
   "otok": {
