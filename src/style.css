@@ -202,3 +202,5 @@ body:not(.overview-mode) #journeyPhoto{display:none!important}
 .overview-mode .source-legend{display:none}.source-legend>span:first-child{color:#a54c14}
 
 #restaurantCatalog{margin:10px 0;color:#233f42}#restaurantCatalog[hidden]{display:none}#restaurantCatalog summary{padding:12px 4px;cursor:pointer;font-weight:700;min-height:44px}.restaurant-method{font-size:14px;line-height:1.7}.restaurant-choice{display:block;width:100%;text-align:left;white-space:normal;padding:12px;margin:8px 0;border:1px solid #bad9d9;border-radius:10px;background:#f3fbfa;color:#233f42}.restaurant-choice strong{display:block;font-size:16px;line-height:1.6}.restaurant-choice strong span{color:#087f8c;white-space:nowrap}.restaurant-choice small{display:block;font-size:14px;line-height:1.7;margin-top:4px}.restaurant-choice:focus-visible{outline:3px solid #087f8c;outline-offset:2px}
+
+.stay-pin span{display:grid;place-items:center;width:28px;height:28px;background:#18743b;color:#fff;font-size:13px;font-weight:700;animation:none}

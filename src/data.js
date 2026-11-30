@@ -1,3 +1,13 @@
+const STAYS=[
+ {type:'stay',id:'stay-sapporo',name:'札幌住宿',city:'札幌',lat:43.0508,lon:141.3485,
+  desc:'2026年12月17日入住 · 12月19日退房 · 2晚',
+  detail:'〒064-0808 北海道札幌市中央区南8条西。地图标记为街区示意，具体丁目和门牌号待预订确认单补齐。',
+  navigationDestination:'〒064-0808 北海道札幌市中央区南8条西',approximate:true},
+ {type:'stay',id:'stay-asahikawa',name:'旭川住宿',city:'旭川',lat:43.7643778,lon:142.3756168,
+  desc:'2026年12月19日入住 · 12月22日退房 · 3晚',
+  detail:'〒070-0034 北海道旭川市4条通17丁目1692-2（高津ビル）。',
+  navigationDestination:'〒070-0034 北海道旭川市4条通17丁目1692-2'}
+];
 const PLACES=[];
 function add(id,name,city,type,lat,lon,days,desc,status,detail,url,phone='',budget=''){PLACES.push({id,name,city,type,lat,lon,days,desc,status,detail,url,phone,budget});}
 add('odori','大通公园 · 圣诞市集','札幌','sight',43.060,141.353,[17,18],'木屋、灯串与电视塔，旅程的圣诞主场。','计划景点','2026年11月20日—12月25日，11:00—21:00。市集与札幌、慕尼黑的姐妹城市关系有关，2002年开始举办。','https://www.sapporo.travel/white-illumination/event/munich/');
