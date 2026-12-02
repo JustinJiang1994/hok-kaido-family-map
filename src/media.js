@@ -1,4 +1,157 @@
 const PLACE_MEDIA={
+  "umedo": {
+    "title": "うめぇ堂 · 札幌场外市场",
+    "tagline": "根室杉山水产直营，可在店头挑选螃蟹；也有招牌海鲜丼。",
+    "highlights": [
+      "活蟹料理",
+      "海鲜丼"
+    ],
+    "details": [
+      "12月19日午餐候选。出发前可电话确认当天蟹种、报价、能否预留及6大1小同桌。"
+    ],
+    "history": "",
+    "facts": [
+      {
+        "label": "地址",
+        "value": "札幌市中央区北11条西22丁目1-26"
+      },
+      {
+        "label": "电话",
+        "value": "0120-788-776"
+      },
+      {
+        "label": "营业",
+        "value": "7:00–15:00，最后点单14:30"
+      }
+    ],
+    "checkedOn": "2026-12-02",
+    "informationSources": [
+      {
+        "title": "官方店铺资料",
+        "url": "https://kk-sugiyama.co.jp/readblog/restaurant"
+      },
+      {
+        "title": "店铺页面",
+        "url": "https://tabelog.com/hokkaido/A0101/A010105/1026592/"
+      }
+    ],
+    "note": "",
+    "photos": []
+  },
+  "omohide": {
+    "title": "おもひで食堂 · 札幌场外市场",
+    "tagline": "可从店前水槽挑选活蟹，现煮；烧烤仅限帝王蟹。",
+    "highlights": [
+      "活蟹料理",
+      "海鲜丼"
+    ],
+    "details": [
+      "12月19日午餐候选。出发前可电话确认当天蟹种、报价、能否预留及6大1小同桌。"
+    ],
+    "history": "",
+    "facts": [
+      {
+        "label": "地址",
+        "value": "札幌市中央区北11条西22丁目1-22"
+      },
+      {
+        "label": "电话",
+        "value": "011-621-3306"
+      },
+      {
+        "label": "营业",
+        "value": "食堂 8:30–16:00，餐食最后点单15:00"
+      }
+    ],
+    "checkedOn": "2026-12-02",
+    "informationSources": [
+      {
+        "title": "官方店铺资料",
+        "url": "https://www.hokkaido-tokusanhin.jp/"
+      },
+      {
+        "title": "店铺页面",
+        "url": "https://tabelog.com/hokkaido/A0101/A010105/1056747/"
+      }
+    ],
+    "note": "",
+    "photos": []
+  },
+  "kanikosen": {
+    "title": "蟹工船 · 二条市场",
+    "tagline": "可在店内挑选活蟹，由店家现场料理；另有海鲜丼及帝王蟹天妇罗。",
+    "highlights": [
+      "活蟹料理",
+      "海鲜丼"
+    ],
+    "details": [
+      "12月19日午餐候选。出发前可电话确认当天蟹种、报价、能否预留及6大1小同桌。"
+    ],
+    "history": "",
+    "facts": [
+      {
+        "label": "地址",
+        "value": "札幌市中央区南2条东1丁目1-4（二条市场北门）"
+      },
+      {
+        "label": "电话",
+        "value": "011-252-7373"
+      }
+    ],
+    "checkedOn": "2026-12-02",
+    "informationSources": [
+      {
+        "title": "官方店铺资料",
+        "url": "https://www.sapporo.travel/gourmet/shop/shop_107-2/"
+      },
+      {
+        "title": "店铺页面",
+        "url": "https://www.sapporokanikosen.com/"
+      }
+    ],
+    "note": "",
+    "photos": []
+  },
+  "marusan-mikami": {
+    "title": "マルサン三上商店 · 札幌场外市场",
+    "tagline": "札幌场外市场的活蟹店；同址二楼是「まるさん亭 本店」。",
+    "highlights": [
+      "活蟹",
+      "同址二楼有餐厅"
+    ],
+    "details": [
+      "帖中价格：4 公斤螃蟹 48,000 円＋料理费 1,000 円，合计 49,000 円；当天供应和价格待确认。"
+    ],
+    "history": "",
+    "facts": [
+      {
+        "label": "地址",
+        "value": "札幌市中央区北12条西20丁目1-3"
+      },
+      {
+        "label": "商店电话",
+        "value": "011-623-5688"
+      },
+      {
+        "label": "二楼餐厅电话",
+        "value": "011-215-5655"
+      }
+    ],
+    "checkedOn": "2026-12-02",
+    "informationSources": [
+      {
+        "title": "官方门店信息",
+        "url": "https://marusan-mikami.co.jp/?mode=f7"
+      },
+      {
+        "title": "用户提供的 Google 地图标点",
+        "url": "https://www.google.com/maps?cid=2404089258004184720"
+      }
+    ],
+    "note": "",
+    "photos": [],
+    "recommendation": "Threads 推荐"
+  },
   "odori": {
     "title": "大通公园 · 圣诞市集",
     "intro": "位于札幌市中心大通公园的季节性市集。夜晚的木屋摊位、灯串和圣诞装饰，让这里成为认识札幌冬日气氛的地方。",
@@ -1717,6 +1870,7 @@ const PLACE_MEDIA={
       "创成川附近散步"
     ],
     "details": [
+      "12月18日札幌午餐候选，预计外带。世壱屋札幌南二条店在二条市场对面（中央区南2条东1丁目1-5），白天9:00–16:00（15:30最后点单），电话011-215-0808。外带马粪海胆＋鲑鱼籽或蓝鳍金枪鱼便当各¥4,320，生海胆饭或生／炙烧双拼各¥5,400。当天供应及能否预留待确认。",
       "市场与其中的餐厅是不同地点，地图上也单独标出了丼兵卫二条市场店。",
       "营业时间随店铺不同；购物先确认价格、份量和保存方式。"
     ],
@@ -1731,11 +1885,19 @@ const PLACE_MEDIA={
         "value": "市场约7:00～17:00；饮食店约7:00～21:00，依各店而异"
       }
     ],
-    "checkedOn": "2026-10-16",
+    "checkedOn": "2026-11-27",
     "informationSources": [
       {
         "title": "官方网站",
         "url": "https://www.sapporo.travel/spot/facility/nijo_fish_market/"
+      },
+      {
+        "title": "世壱屋札幌南二条店 · 外带菜单",
+        "url": "https://visitor.goodmenu.io/ja/m/menu_d7nm34xfab9a43-uni-specialty-store-yoichiya-sapporo-minami-2-jo-branch-9001600"
+      },
+      {
+        "title": "世壱屋 · 官方门店信息",
+        "url": "https://uniyoichiya.jp/pages/about-us"
       }
     ],
     "note": "",
